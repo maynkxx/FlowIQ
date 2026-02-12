@@ -7,7 +7,7 @@ The pipeline follows real-world **data engineering practices** such as increment
 ---
 
 ## Architecture
-
+![FlowIQ Architecture](architecture.png)
 Raw Data → Incremental Transform → Partitioned Parquet Storage → SQL Analytics → Automated Pipeline
 
 ---
