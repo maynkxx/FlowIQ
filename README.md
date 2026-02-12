@@ -1,4 +1,4 @@
-# 🚀 Scalable End-to-End Data Pipeline
+# Scalable End-to-End Data Pipeline
 
 ## Overview
 This project implements a **production-style data pipeline** that ingests, processes, stores, and analyzes streaming sales data using Python and SQL.  
